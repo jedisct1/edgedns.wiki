@@ -12,6 +12,7 @@ Core DNS code
 - [ ] Performance: review non-refcounted `Clone()` calls, review `Arc` usage.
 - [ ] Performance: review mutexes/rwlocks. Remove them, reduce their scope, make them fine-grained (cheap with `parking_lot`), instrument them.
 - [ ] TCP fallback for upstream servers.
+- [ ] Make the DNS parsing code a standalone crate.
 - [ ] Add more metrics, especially metrics that can be useful to understand the root cause when things go wrong.
 - [ ] Keep track of top-k IPs, names, queries/upstream server, nxdomain/upstream server, nxdomain/zone. This will be useful for detecting attacks & rate limiting.
 - [ ] Security: implement SLIP.
