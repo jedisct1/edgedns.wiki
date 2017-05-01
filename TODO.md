@@ -1,16 +1,19 @@
 Core DNS code
 =============
 
-- [ ] Rewrite the `rust-framestream` crate using Tokio/Futures.
-- [ ] Per-upstream RTT estimators, in order to dynamically adjust retries/timeouts
-- [ ] Purging zones. Quick and lazy way: use a suffix trie (or qptrie) alongside of the current cache data structure.
-- [ ] Purging zones. More efficient way: rewrite the current cache data structure to use suffix tries instead of hash tables to index names.
+- [ ] Update the `rust-framestream` crate (used by dnstap) to use Tokio/Futures.
+- [ ] Per-upstream RTT estimators, in order to dynamically adjust retries/timeouts.
+- [ ] Parse EDNS-Client-Subnet data.
+- [ ] Implement zone purge. Quick and lazy way: use a suffix trie (or qptrie) alongside of the current cache data structure.
+- [ ] Implement zone purge. More efficient way: rewrite the current cache data structure to use suffix tries instead of hash tables to index names.
+- [ ] Make all the currently hard-coded values configurable.
 - [ ] Performance: replace boxed `Future`s with `impl Trait` or enumerations.
 - [ ] Performance: use smallarray instead of heap-allocated vectors where applicable.
 - [ ] Performance: review non-refcounted `Clone()` calls, review `Arc` usage.
 - [ ] Performance: review mutexes/rwlocks. Remove them, reduce their scope, make them fine-grained (cheap with `parking_lot`), instrument them.
+- [ ] TCP fallback for upstream servers.
 - [ ] Add more metrics, especially metrics that can be useful to understand the root cause when things go wrong.
-- [ ] Keep track of top-k IPs, names, queries/upstream server.
+- [ ] Keep track of top-k IPs, names, queries/upstream server, nxdomain/upstream server, nxdomain/zone. This will be useful for detecting attacks & rate limiting.
 - [ ] Security: implement SLIP.
-- [ ] Add a test framework + measure test coverage
+- [ ] Add a test framework + measure code coverage.
 - [ ] Fuzz all the critical paths.
