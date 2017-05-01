@@ -8,7 +8,7 @@ Core DNS code
 - [ ] Update the `rust-framestream` crate (used by dnstap) to use Tokio/Futures.
 - [ ] Make all the currently hard-coded values configurable.
 - [ ] Performance: replace boxed `Future`s with `impl Trait` or enumerations.
-- [ ] Performance: use smallarray instead of heap-allocated vectors where applicable.
+- [ ] Performance: use `smallarray` instead of heap-allocated vectors where applicable.
 - [ ] Performance: review non-refcounted `Clone()` calls, review `Arc` usage.
 - [ ] Performance: review mutexes/rwlocks. Remove them, reduce their scope, make them fine-grained (cheap with `parking_lot`), instrument them.
 - [ ] TCP fallback for upstream servers.
@@ -17,3 +17,13 @@ Core DNS code
 - [ ] Security: implement SLIP.
 - [ ] Add a test framework + measure code coverage.
 - [ ] Fuzz all the critical paths.
+- [ ] Replace threads with dedicated processes, measure performance implications.
+
+Multi-tenancy
+=============
+
+Hooks
+=====
+
+Configurable logging
+====================
