@@ -1,11 +1,11 @@
 Core DNS code
 =============
 
-- [ ] Update the `rust-framestream` crate (used by dnstap) to use Tokio/Futures.
 - [ ] Per-upstream RTT estimators, in order to dynamically adjust retries/timeouts.
 - [ ] Parse EDNS-Client-Subnet data.
 - [ ] Implement zone purge. Quick and lazy way: use a suffix trie (or qptrie) alongside of the current cache data structure.
 - [ ] Implement zone purge. More efficient way: rewrite the current cache data structure to use suffix tries instead of hash tables to index names.
+- [ ] Update the `rust-framestream` crate (used by dnstap) to use Tokio/Futures.
 - [ ] Make all the currently hard-coded values configurable.
 - [ ] Performance: replace boxed `Future`s with `impl Trait` or enumerations.
 - [ ] Performance: use smallarray instead of heap-allocated vectors where applicable.
