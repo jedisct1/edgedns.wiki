@@ -1,7 +1,7 @@
 Core DNS code
 =============
 
-- [ ] Per-upstream RTT estimators, in order to dynamically adjust retries/timeouts.
+- [X] Per-upstream RTT estimators, in order to dynamically adjust retries/timeouts.
 - [ ] Parse EDNS-Client-Subnet data.
 - [ ] Implement zone purge. Quick and lazy way: use a suffix trie (or qptrie) alongside of the current cache data structure.
 - [ ] Implement zone purge. More efficient way: rewrite the current cache data structure to use suffix tries instead of hash tables to index names.
@@ -19,6 +19,11 @@ Core DNS code
 - [ ] Add a test framework + measure code coverage.
 - [ ] Fuzz all the critical paths.
 - [ ] Replace threads with dedicated processes, measure performance implications.
+
+DNS packet inspection/mangling
+==============================
+
+- [ ] Write a new crate to walk over RRs, expose properties with an object-like API, and allows in-place modification of RRs.
 
 Multi-tenancy
 =============
