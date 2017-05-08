@@ -7,6 +7,7 @@ Core DNS code
 - [ ] Implement zone purge. More efficient way: rewrite the current cache data structure to use suffix tries instead of hash tables to index names.
 - [ ] Update the `rust-framestream` crate (used by dnstap) to use Tokio/Futures.
 - [ ] Make all the currently hard-coded values configurable.
+- [ ] Configuration reload (without restarting everything).
 - [ ] Performance: replace boxed `Future`s with `impl Trait` or enumerations.
 - [ ] Performance: use `smallarray` instead of heap-allocated vectors where applicable.
 - [ ] Performance: review non-refcounted `Clone()` calls, review `Arc` usage.
