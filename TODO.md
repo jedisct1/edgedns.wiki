@@ -15,9 +15,9 @@ Core DNS code
 - [ ] Make the DNS parsing code a standalone crate.
 - [ ] Add more metrics, especially metrics that can be useful to understand the root cause when things go wrong.
   - [ ] RR types
-  - [ ] Response sizes
+  - [ ] Response sizes (quantiles)
   - [X] Number of inflight queries to upstream servers
-  - [X] Average RTT (eventually: use buckets/percentiles)
+  - [X] Average RTT (eventually: use quantiles)
 - [ ] Keep track of top-k IPs, names, queries/upstream server, nxdomain/upstream server, nxdomain/zone. This will be useful for detecting attacks & rate limiting.
 - [ ] Security: implement SLIP.
 - [ ] Add a test framework + measure code coverage.
